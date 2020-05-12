@@ -4,4 +4,4 @@ I am collecting a bibliography here of papers we are reading on electron tomogra
 
 This is part of an effort by mathematicians and reconstruction specialists without much experience in electron tomography to see if we can help.
 
-We has two  talks in a <a "hreff=https://www.icms.org.uk/V_ITC.php">seminar hosted by the ICMS </a>on May 7th 2020 and the slides and videos will soon be available.
+We has two  talks in a <a href="https://www.icms.org.uk/V_ITC.php">seminar hosted by the ICMS </a>on May 7th 2020 and the slides and videos will soon be available.
